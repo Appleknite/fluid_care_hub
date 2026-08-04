@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title = "Page Not Found | Fluid Care Hub";
+const description = "The requested page could not be found. Return to the thermic fluid guide.";
+---
+<BaseLayout title={title} description={description}>
+  <main id="main-content" class="page-shell">
+    <p class="error-code" aria-hidden="true">404</p>
+    <h1>That page is not here.</h1>
+    <p class="lede">Use the thermic fluid guide to continue from the main topic.</p>
+    <div class="button-row">
+      <a class="button" href="/thermic-fluid/">Go to the thermic fluid guide</a>
+      <a class="button secondary" href="/">Return home</a>
+    </div>
+  </main>
+</BaseLayout>

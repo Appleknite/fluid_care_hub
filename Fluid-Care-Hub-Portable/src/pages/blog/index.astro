@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
+
+const title = "Thermic Fluid Technical Updates | Fluid Care Hub";
+const description = "Focused updates on thermic fluid sampling, shutdown planning, maintenance and operating practice.";
+const breadcrumbs = [
+  { label: "Home", url: "/" },
+  { label: "Updates", url: "/blog/" },
+];
+const posts = [
+  {
+    date: "29 July 2026",
+    title: "How to prepare for a thermic fluid shutdown",
+    description: "The information and checks that make a planned fluid intervention faster and more useful.",
+    url: "/blog/thermic-fluid-shutdown-preparation/",
+  },
+  {
+    date: "29 July 2026",
+    title: "Why one fluid sample is not a maintenance programme",
+    description: "How consistent sampling and trend review improve the quality of thermic fluid decisions.",
+    url: "/blog/why-trending-matters/",
+  },
+];
+---
+<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <main id="main-content" class="page-shell">
+    <Breadcrumbs items={breadcrumbs} />
+    <header class="article-header">
+      <h1>Timely operating notes.</h1>
+      <p class="lede">Shorter pieces for maintenance windows, sampling practice and other topics that change with operating context.</p>
+    </header>
+    <section class="section">
+      <div class="card-grid">
+        {posts.map((post) => (
+          <article class="card">
+            <h2>{post.title}</h2>
+            <time class="post-date">{post.date}</time>
+            <p>{post.description}</p>
+            <a href={post.url}>Read update</a>
+          </article>
+        ))}
+      </div>
+    </section>
+  </main>
+</BaseLayout>

@@ -1,0 +1,89 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const title = "Thermic Fluid Guides for Industrial Systems";
+const description = "Practical thermic fluid selection, testing and maintenance guidance for plant engineers, maintenance teams and procurement buyers.";
+const guides = [
+  {
+    title: "Thermic fluid overview",
+    text: "Understand what thermic fluid is, how the closed loop works, its main components and where it is used.",
+    url: "/thermic-fluid/",
+  },
+  {
+    title: "Thermic fluid vs alternatives",
+    text: "Compare thermic fluid, steam and electric heating against the process—not in isolation.",
+    url: "/thermic-fluid/vs-alternatives/",
+  },
+  {
+    title: "Choosing fluid by industry",
+    text: "Match temperature, process, safety and compatibility requirements before comparing brands.",
+    url: "/thermic-fluid/choosing-fluid-by-industry/",
+  },
+  {
+    title: "Maintenance schedule",
+    text: "Build shift, weekly, monthly and shutdown checks into a practical operating rhythm.",
+    url: "/thermic-fluid/maintenance-schedule/",
+  },
+  {
+    title: "Replacement signs and degradation causes",
+    text: "Connect operational warning signs with the system conditions that damage thermic fluid.",
+    url: "/thermic-fluid/signs-fluid-needs-replacement/",
+  },
+  {
+    title: "Testing and analysis",
+    text: "Use representative samples and trends to confirm fluid condition and choose the next action.",
+    url: "/thermic-fluid/testing-and-analysis/",
+  },
+];
+
+const breadcrumbs = [{ label: "Home", url: "/" }];
+---
+<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <main id="main-content">
+    <section class="page-shell hero">
+      <div>
+        <h1>Make better thermic fluid decisions.</h1>
+        <p class="lede">Field-focused guidance for engineers and buyers who need to select, test, maintain or recover a thermic fluid system—without marketing filler.</p>
+        <div class="button-row">
+          <a class="button" href="/thermic-fluid/">Start with the overview</a>
+          <a class="button secondary" href="/contact/?topic=thermic-fluid">Ask about a system</a>
+        </div>
+      </div>
+      <aside class="hero-note">
+        <strong>Phase 1 focus: Thermic fluid</strong>
+        One tightly connected technical cluster covering selection, degradation, testing, maintenance and replacement decisions.
+      </aside>
+    </section>
+
+    <section class="section">
+      <div class="page-shell">
+        <header class="section-intro">
+          <h2>Start with the operating question</h2>
+          <p>Each of the six guides answers one operating question completely, then directs the reader to the next decision only when it is needed.</p>
+        </header>
+        <ol class="guide-index">
+          {guides.map((guide, index) => (
+            <li class="guide-entry">
+              <span class="guide-number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+              <div class="guide-copy">
+                <h3>{guide.title}</h3>
+                <p>{guide.text}</p>
+              </div>
+              <a href={guide.url}>Read guide</a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="page-shell section-heading section-heading--offset">
+        <h2>Independent guidance, direct routes to action</h2>
+        <div>
+          <p>Fluid Care Hub is designed as a technical resource. When a reader needs hands-on thermic fluid cleaning, filtration, treatment or analysis support, the relevant guide routes them to QuickPetro.</p>
+          <a href="/about/">How the resource is supported</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

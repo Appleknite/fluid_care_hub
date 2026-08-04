@@ -1,0 +1,21 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [
+    ".astro/types.d.ts",
+    "src/**/*",
+    "astro.config.mjs"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "astro-dist",
+    "app",
+    "build",
+    "db",
+    "examples",
+    "worker",
+    "vite.config.ts",
+    "next.config.ts",
+    "drizzle.config.ts"
+  ]
+}

@@ -1,0 +1,81 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+
+const title = "Contact Fluid Care Hub | Route an Industrial Enquiry";
+const description = "Send a thermic fluid, lubricant or petroleum-testing enquiry to the business best placed to help.";
+const breadcrumbs = [
+  { label: "Home", url: "/" },
+  { label: "Contact", url: "/contact/" },
+];
+---
+<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <main id="main-content" class="page-shell">
+    <Breadcrumbs items={breadcrumbs} />
+    <div class="article-grid">
+      <section>
+        <header class="article-header">
+          <h1>Route your enquiry to the right team.</h1>
+          <p class="lede">Choose the topic and include the operating detail needed for a useful first response.</p>
+        </header>
+        <div class="article-body">
+          <div class="placeholder-note" role="note">
+            [NEEDS: Formspree endpoint] Form delivery will be activated when the endpoint is supplied.
+          </div>
+          <form action="[NEEDS: Formspree endpoint]" method="POST">
+            <div class="form-grid">
+              <label>
+                Name
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                Work email
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+              <label>
+                Company
+                <input type="text" name="company" autocomplete="organization" />
+              </label>
+              <label>
+                Topic
+                <select name="topic" required>
+                  <option value="">Select a topic</option>
+                  <option value="thermic-fluid">Thermic fluid — QuickPetro</option>
+                  <option value="lubricants">Lubricants — Legato</option>
+                  <option value="testing">Testing — Dev Petroleum Laboratory</option>
+                  <option value="editorial">Fluid Care Hub content</option>
+                </select>
+              </label>
+              <label class="full-field">
+                What is happening?
+                <textarea name="message" placeholder="Include fluid name, operating temperature, system volume, symptoms, maintenance history and available test results." required></textarea>
+              </label>
+              <input type="hidden" name="_subject" value="Fluid Care Hub enquiry" />
+            </div>
+            <div class="button-row">
+              <button class="button" type="submit">Send enquiry</button>
+            </div>
+          </form>
+          <script is:inline>
+            const topic = new URLSearchParams(window.location.search).get("topic");
+            const topicSelect = document.querySelector('select[name="topic"]');
+            if (topic && topicSelect?.querySelector(`option[value="${CSS.escape(topic)}"]`)) {
+              topicSelect.value = topic;
+            }
+          </script>
+        </div>
+      </section>
+      <aside class="article-aside">
+        <strong>Useful details</strong>
+        <ul>
+          <li>Fluid product and age</li>
+          <li>Normal and maximum temperature</li>
+          <li>System volume</li>
+          <li>Observed symptoms</li>
+          <li>Latest lab report</li>
+          <li>Planned shutdown date</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+</BaseLayout>

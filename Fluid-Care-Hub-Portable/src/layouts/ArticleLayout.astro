@@ -1,0 +1,81 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import CTA from "../components/CTA.astro";
+import RelatedLinks from "../components/RelatedLinks.astro";
+
+const {
+  frontmatter: {
+    title,
+    metaTitle,
+    description,
+    published = "2026-07-29",
+    updated = "2026-07-29",
+    breadcrumbs = [
+      { label: "Home", url: "/" },
+      { label: title, url: Astro.url.pathname },
+    ],
+    related = [],
+    cta = true,
+    schemaType = "Article",
+    faqs = [],
+  },
+} = Astro.props;
+
+const articleSchema = {
+  "@type": schemaType,
+  headline: title,
+  description,
+  datePublished: published,
+  dateModified: updated,
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).toString(),
+  author: { "@type": "Organization", name: "QuickPetro", url: "https://quickpetro.in" },
+  publisher: { "@type": "Organization", name: "QuickPetro", url: "https://quickpetro.in" },
+};
+type FAQ = { question: string; answer: string };
+const schema: Record<string, unknown>[] = [articleSchema];
+if (faqs.length) {
+  schema.push({
+    "@type": "FAQPage",
+    mainEntity: (faqs as FAQ[]).map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
+  });
+}
+---
+<BaseLayout
+  title={metaTitle}
+  description={description}
+  ogType="article"
+  breadcrumbs={breadcrumbs}
+  schema={schema}
+>
+  <main id="main-content" class="page-shell">
+    <Breadcrumbs items={breadcrumbs} />
+    <div class="article-grid">
+      <article>
+        <header class="article-header">
+          <h1>{title}</h1>
+          <p class="lede">{description}</p>
+          <p class="article-meta">Reviewed {updated} · Practical guidance for plant and maintenance teams</p>
+        </header>
+        <div class="article-body">
+          <slot />
+        </div>
+        <RelatedLinks links={related} />
+        {cta && <CTA />}
+      </article>
+      <aside class="article-aside">
+        <strong>Use this guide with</strong>
+        <ul>
+          <li>Your fluid supplier’s product data</li>
+          <li>Your system design limits</li>
+          <li>Your site safety procedure</li>
+          <li>Representative fluid analysis</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+</BaseLayout>

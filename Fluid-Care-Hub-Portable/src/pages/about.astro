@@ -1,0 +1,78 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+
+const title = "About Fluid Care Hub | Industrial Fluid Expertise";
+const description = "Learn how QuickPetro, Legato Speciality Lubricants and Dev Petroleum Testing Laboratory support this technical resource.";
+const breadcrumbs = [
+  { label: "Home", url: "/" },
+  { label: "About", url: "/about/" },
+];
+const schema = {
+  "@type": "Organization",
+  name: "Fluid Care Hub",
+  url: "https://fluidcarehub.com",
+  description,
+  member: [
+    { "@type": "Organization", name: "QuickPetro", url: "https://quickpetro.in" },
+    { "@type": "Organization", name: "Legato Speciality Lubricants", url: "https://legato.com" },
+    { "@type": "Organization", name: "Dev Petroleum Testing Laboratory", url: "https://devpetroleum.com" },
+  ],
+};
+---
+<BaseLayout title={title} description={description} breadcrumbs={breadcrumbs} schema={schema}>
+  <main id="main-content" class="page-shell">
+    <Breadcrumbs items={breadcrumbs} />
+    <article class="article-grid">
+      <div>
+        <header class="article-header">
+          <h1>Operational knowledge, made easier to use.</h1>
+          <p class="lede">Fluid Care Hub turns practical industrial-fluid questions into clear guides for plant engineers, maintenance teams and procurement buyers.</p>
+        </header>
+        <div class="article-body">
+          <h2>Why this site exists</h2>
+          <p>Thermic fluid decisions are rarely isolated product choices. Fluid condition depends on system design, operating temperature, flow, exposure to air, contamination, maintenance history and the way samples are collected. A useful answer must connect those factors instead of repeating a product brochure.</p>
+          <p>Phase 1 therefore focuses on one complete topic cluster: thermic fluid. The goal is to help a reader move from an operating symptom to a sensible next step—check records, inspect the system, take a representative sample, interpret the results, and choose maintenance or replacement based on evidence.</p>
+
+          <h2>Businesses behind the subject knowledge</h2>
+          <div class="card-grid">
+            <section class="card">
+              <h3>QuickPetro</h3>
+              <p class="card-context">Thermic fluid systems</p>
+              <p>Thermic fluid treatment, filtration, cleaning and fluid-condition support.</p>
+              <a href="https://quickpetro.in" rel="external">Visit QuickPetro</a>
+            </section>
+            <section class="card">
+              <h3>Legato Speciality Lubricants</h3>
+              <p class="card-context">Lubricants</p>
+              <p>Automotive and industrial lubricants and speciality synthetic fluids.</p>
+              <a href="https://legato.com" rel="external">Visit Legato</a>
+            </section>
+            <section class="card">
+              <h3>Dev Petroleum Testing Laboratory</h3>
+              <p class="card-context">Laboratory</p>
+              <p>Petroleum-product testing laboratory described as NABL/ISO 17025 accredited.</p>
+              <a href="https://devpetroleum.com" rel="external">Visit the laboratory</a>
+            </section>
+          </div>
+
+          <blockquote><p>[NEEDS: specific NABL certificate number and scope for Dev Petroleum Testing Laboratory]</p></blockquote>
+
+          <h2>Editorial approach</h2>
+          <p>Content is written for decisions, not keyword density. Technical limits should always be checked against the actual fluid data sheet, system design documents and site safety procedure. Where laboratory results are involved, trends and operating context matter more than a single number viewed alone.</p>
+          <p>No testimonials, client logos, case studies or certification details are invented. Specific credentials that have not been supplied remain clearly marked for confirmation before the final domain launch.</p>
+        </div>
+      </div>
+      <aside class="article-aside">
+        <strong>Phase 1 boundaries</strong>
+        <ul>
+          <li>Thermic fluid only</li>
+          <li>No advertising</li>
+          <li>No user accounts</li>
+          <li>No database</li>
+          <li>One relevant CTA path</li>
+        </ul>
+      </aside>
+    </article>
+  </main>
+</BaseLayout>
