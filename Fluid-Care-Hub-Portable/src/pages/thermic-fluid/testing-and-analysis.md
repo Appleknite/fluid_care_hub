@@ -41,7 +41,7 @@ Thermic-fluid testing should answer a maintenance question: is the fluid stable,
 | High-temperature, continuous or severe duty | About every 6 months, or as supplier/site risk requires |
 | After overheat, contamination or another major upset | Immediately after the system is made safe and a representative sample can be taken |
 
-<p class="table-note">These are general planning intervals, not universal rules. Increase frequency for worsening trends, critical service, a new charge, treatment follow-up or supplier requirements. See the <a href="/thermic-fluid/maintenance-schedule/">Maintenance Schedule</a> for shift, weekly and monthly operating checks.</p>
+<p class="table-note">These are general planning intervals, not universal rules. Increase frequency for worsening trends, critical service, a new charge, treatment follow-up or supplier requirements. See the <a href="../maintenance-schedule/">Maintenance Schedule</a> for shift, weekly and monthly operating checks.</p>
 
 ## 3. Visual examination
 
@@ -65,7 +65,7 @@ Flash point measures the temperature at which vapours ignite under a specified t
 
 ## 7. Carbon residue
 
-Carbon residue indicates deposit-forming tendency under the defined test. A rising trend supports the sludge and deposit evidence described in [Signs Fluid Needs Replacement](/thermic-fluid/signs-fluid-needs-replacement/#sludge-deposits-and-filter-blockage).
+Carbon residue indicates deposit-forming tendency under the defined test. A rising trend supports the sludge and deposit evidence described in [Signs Fluid Needs Replacement](../signs-fluid-needs-replacement/#sludge-deposits-and-filter-blockage).
 
 ## 8. Moisture content
 

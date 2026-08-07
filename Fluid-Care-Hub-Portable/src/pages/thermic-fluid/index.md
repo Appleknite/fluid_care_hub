@@ -26,22 +26,23 @@ Thermic fluid—also called thermal oil, hot oil or heat-transfer fluid—is a l
 
 The word “thermic” simply refers to heat. Instead of producing steam and sending it to the process, the system heats a stable liquid and keeps circulating it. This is useful when a plant needs repeatable indirect heating for reactors, dryers, presses, ovens, tanks or heat exchangers.
 
-<div class="heating-medium-compare" aria-label="High-level comparison of steam and thermic fluid heating">
-  <div class="medium-card">
-    <svg class="medium-icon" viewBox="0 0 64 64" aria-hidden="true">
-      <path d="M14 48h36V26H14zM20 26V16h24v10M27 38h10M22 12c0-4 4-4 4-8M34 12c0-4 4-4 4-8"></path>
-      <circle cx="44" cy="38" r="5"></circle>
-      <path d="M44 38l3-2"></path>
-    </svg>
-    <div><strong>Steam heating</strong><span>Higher steam temperatures generally require higher saturation pressure.</span></div>
+<div class="pressure-scale" aria-label="Circuit pressure comparison of steam and thermic fluid heating">
+  <p class="pressure-scale-title">Circuit pressure required to deliver the same process temperature</p>
+  <div class="pressure-scale-track">
+    <div class="pressure-scale-fill"></div>
+    <div class="pressure-scale-point pressure-scale-point--fluid"></div>
+    <div class="pressure-scale-point pressure-scale-point--steam"></div>
   </div>
-  <div class="medium-card medium-card--fluid">
-    <svg class="medium-icon" viewBox="0 0 64 64" aria-hidden="true">
-      <path d="M13 21h18v22H13zM38 18h12v10H38zM31 26h7M50 23h5v25H24v-5"></path>
-      <path d="M18 16c0-4 4-5 4-9M22 52c0 4-4 5-4 9"></path>
-      <circle cx="18" cy="49" r="5"></circle>
-    </svg>
-    <div><strong>Liquid-phase thermic fluid</strong><span>High-temperature heat can be distributed at comparatively low circuit pressure.</span></div>
+  <div class="pressure-scale-axis"><span>Low pressure</span><span>High pressure</span></div>
+  <div class="pressure-scale-labels">
+    <div class="pressure-scale-label pressure-scale-label--fluid">
+      <strong>Liquid-phase thermic fluid</strong>
+      <span>High-temperature heat at comparatively low circuit pressure.</span>
+    </div>
+    <div class="pressure-scale-label pressure-scale-label--steam">
+      <strong>Steam heating</strong>
+      <span>Higher steam temperatures generally require higher saturation pressure.</span>
+    </div>
   </div>
 </div>
 
@@ -72,40 +73,105 @@ The word “thermic” simply refers to heat. Instead of producing steam and sen
       </marker>
     </defs>
     <path class="pipe pipe--hot" marker-end="url(#arrow-hot)" d="M240 260H330"></path>
+    <path class="pipe-flow pipe-flow--hot" d="M240 260H330"></path>
     <path class="pipe pipe--hot" marker-end="url(#arrow-hot)" d="M530 260H760"></path>
+    <path class="pipe-flow pipe-flow--hot" d="M530 260H760"></path>
     <path class="pipe pipe--cool" marker-end="url(#arrow-cool)" d="M990 260v190H155V315"></path>
+    <path class="pipe-flow pipe-flow--cool" d="M990 260v190H155V315"></path>
     <path class="diagram-branch" d="M360 430v-80H235v-35"></path>
     <path class="diagram-branch" d="M430 175V118"></path>
-    <rect class="diagram-node diagram-node--return" x="70" y="215" width="170" height="100" rx="6"></rect>
-    <text class="diagram-title" x="155" y="258" text-anchor="middle">Circulation</text>
-    <text class="diagram-title" x="155" y="284" text-anchor="middle">pump</text>
-    <rect class="diagram-node diagram-node--heat" x="330" y="190" width="200" height="140" rx="6"></rect>
-    <path class="heater-flame" d="M405 294c-21-22 6-35 1-60 20 12 27 29 17 43 13-7 18-18 17-30 17 17 18 40 3 52-12 10-27 9-38-5z"></path>
-    <text class="diagram-title" x="430" y="225" text-anchor="middle">Thermic fluid heater</text>
-    <rect class="diagram-node" x="760" y="190" width="230" height="140" rx="6"></rect>
-    <path class="exchanger-coil" d="M805 270c20-48 36 48 56 0s36 48 56 0"></path>
-    <text class="diagram-title" x="875" y="225" text-anchor="middle">Process heat exchanger</text>
-    <text class="diagram-label" x="875" y="306" text-anchor="middle">Heat delivered to process</text>
-    <rect class="diagram-node" x="285" y="430" width="150" height="90" rx="6"></rect>
-    <text class="diagram-title" x="360" y="468" text-anchor="middle">Expansion tank</text>
-    <text class="diagram-label" x="360" y="494" text-anchor="middle">Volume and level control</text>
-    <rect class="diagram-node diagram-node--control" x="625" y="225" width="70" height="70" rx="35"></rect>
-    <path class="control-symbol" d="M644 246l32 28M676 246l-32 28"></path>
-    <text class="diagram-label" x="660" y="318" text-anchor="middle">Control valve</text>
-    <rect class="diagram-node diagram-node--safety" x="385" y="65" width="90" height="55" rx="6"></rect>
-    <text class="diagram-label" x="430" y="88" text-anchor="middle">Safety</text>
-    <text class="diagram-label" x="430" y="107" text-anchor="middle">device</text>
+    <g class="node-group" data-target="2">
+      <rect class="diagram-node diagram-node--return" x="70" y="215" width="170" height="100" rx="6"></rect>
+      <text class="diagram-title" x="155" y="258" text-anchor="middle">Circulation</text>
+      <text class="diagram-title" x="155" y="284" text-anchor="middle">pump</text>
+    </g>
+    <g class="node-group" data-target="1">
+      <rect class="diagram-node diagram-node--heat" x="330" y="190" width="200" height="140" rx="6"></rect>
+      <path class="heater-flame" d="M405 294c-21-22 6-35 1-60 20 12 27 29 17 43 13-7 18-18 17-30 17 17 18 40 3 52-12 10-27 9-38-5z"></path>
+      <text class="diagram-title" x="430" y="225" text-anchor="middle">Thermic fluid heater</text>
+    </g>
+    <g class="node-group" data-target="3">
+      <rect class="diagram-node" x="760" y="190" width="230" height="140" rx="6"></rect>
+      <path class="exchanger-coil" d="M805 270c20-48 36 48 56 0s36 48 56 0"></path>
+      <text class="diagram-title" x="875" y="225" text-anchor="middle">Process heat exchanger</text>
+      <text class="diagram-label" x="875" y="306" text-anchor="middle">Heat delivered to process</text>
+    </g>
+    <g class="node-group" data-target="4">
+      <rect class="diagram-node" x="285" y="430" width="150" height="90" rx="6"></rect>
+      <text class="diagram-title" x="360" y="468" text-anchor="middle">Expansion tank</text>
+      <text class="diagram-label" x="360" y="494" text-anchor="middle">Volume and level control</text>
+    </g>
+    <g class="node-group" data-target="6">
+      <rect class="diagram-node diagram-node--control" x="625" y="225" width="70" height="70" rx="35"></rect>
+      <path class="control-symbol" d="M644 246l32 28M676 246l-32 28"></path>
+      <text class="diagram-label" x="660" y="318" text-anchor="middle">Control valve</text>
+    </g>
+    <g class="node-group" data-target="6">
+      <rect class="diagram-node diagram-node--safety" x="385" y="65" width="90" height="55" rx="6"></rect>
+      <text class="diagram-label" x="430" y="88" text-anchor="middle">Safety</text>
+      <text class="diagram-label" x="430" y="107" text-anchor="middle">device</text>
+    </g>
     <text class="flow-label flow-label--hot" x="590" y="238" text-anchor="middle">Hot supply</text>
     <text class="flow-label flow-label--cool" x="650" y="475" text-anchor="middle">Cooler return</text>
-    <g class="diagram-callout"><circle cx="315" cy="180" r="18"></circle><text x="315" y="186" text-anchor="middle">1</text></g>
-    <g class="diagram-callout"><circle cx="55" cy="205" r="18"></circle><text x="55" y="211" text-anchor="middle">2</text></g>
-    <g class="diagram-callout"><circle cx="1005" cy="180" r="18"></circle><text x="1005" y="186" text-anchor="middle">3</text></g>
-    <g class="diagram-callout"><circle cx="270" cy="420" r="18"></circle><text x="270" y="426" text-anchor="middle">4</text></g>
-    <g class="diagram-callout"><circle cx="535" cy="450" r="18"></circle><text x="535" y="456" text-anchor="middle">5</text></g>
-    <g class="diagram-callout"><circle cx="710" cy="210" r="18"></circle><text x="710" y="216" text-anchor="middle">6</text></g>
+    <g class="diagram-callout" data-target="1"><circle cx="315" cy="180" r="18"></circle><text x="315" y="186" text-anchor="middle">1</text></g>
+    <g class="diagram-callout" data-target="2"><circle cx="55" cy="205" r="18"></circle><text x="55" y="211" text-anchor="middle">2</text></g>
+    <g class="diagram-callout" data-target="3"><circle cx="1005" cy="180" r="18"></circle><text x="1005" y="186" text-anchor="middle">3</text></g>
+    <g class="diagram-callout" data-target="4"><circle cx="270" cy="420" r="18"></circle><text x="270" y="426" text-anchor="middle">4</text></g>
+    <g class="diagram-callout" data-target="5"><circle cx="535" cy="450" r="18"></circle><text x="535" y="456" text-anchor="middle">5</text></g>
+    <g class="diagram-callout" data-target="6"><circle cx="710" cy="210" r="18"></circle><text x="710" y="216" text-anchor="middle">6</text></g>
   </svg>
   <figcaption>Simplified liquid-phase system. The numbered callouts match the component reference below. Actual piping, expansion arrangements and safeguards must follow the system design and fluid supplier’s requirements.</figcaption>
+
+  <div class="detail-panel">
+    <p class="detail-empty" id="detail-empty">Click a component in the diagram to see what it does.</p>
+    <div class="detail-content" data-panel="1">
+      <span class="detail-number">1</span><span class="detail-title">Thermic fluid heater</span>
+      <span class="detail-role">the heat source</span>
+      <p class="detail-text">Transfers energy from a burner, electric element or another source into the circulating fluid.</p>
+    </div>
+    <div class="detail-content" data-panel="2">
+      <span class="detail-number">2</span><span class="detail-title">Circulation pump</span>
+      <span class="detail-role">keeps the fluid moving</span>
+      <p class="detail-text">Maintains the flow required to carry heat and protect the heater surface from excessive film temperature.</p>
+    </div>
+    <div class="detail-content" data-panel="3">
+      <span class="detail-number">3</span><span class="detail-title">Process heat exchanger or user</span>
+      <span class="detail-role">where the heat is used</span>
+      <p class="detail-text">Transfers heat from the fluid into a reactor, dryer, oven, tank, press or other process equipment.</p>
+    </div>
+    <div class="detail-content" data-panel="4">
+      <span class="detail-number">4</span><span class="detail-title">Expansion tank</span>
+      <span class="detail-role">allows the fluid to expand</span>
+      <p class="detail-text">Accommodates fluid-volume changes as the system heats and cools and provides a controlled point for level management.</p>
+    </div>
+    <div class="detail-content" data-panel="5">
+      <span class="detail-number">5</span><span class="detail-title">Supply and return piping</span>
+      <span class="detail-role">the circulation path</span>
+      <p class="detail-text">Carries hot fluid to the process and cooler fluid back to the heater.</p>
+    </div>
+    <div class="detail-content" data-panel="6">
+      <span class="detail-number">6</span><span class="detail-title">Controls and safety devices</span>
+      <span class="detail-role">the system safeguards</span>
+      <p class="detail-text">Monitor temperature, pressure and flow and stop or limit heating when operating conditions become unsafe.</p>
+    </div>
+  </div>
 </figure>
+
+<script>
+  const targets = document.querySelectorAll('.system-schematic [data-target]');
+  const panels = document.querySelectorAll('.system-schematic .detail-content');
+  const emptyState = document.getElementById('detail-empty');
+
+  function showPanel(id) {
+    emptyState.style.display = 'none';
+    panels.forEach((p) => p.classList.toggle('is-visible', p.dataset.panel === id));
+    targets.forEach((el) => el.classList.toggle('is-active', el.dataset.target === id));
+  }
+
+  targets.forEach((el) => {
+    el.addEventListener('click', () => showPanel(el.dataset.target));
+  });
+</script>
 
 ## Main components
 
@@ -133,20 +199,18 @@ The usable temperature range depends on the exact product—not only whether it 
 
 > **Important:** Actual bulk and film-temperature limits are product-specific. “Food-grade” describes suitability for a regulated use; it is not a separate fluid chemistry, and a food-grade fluid may be mineral-based or synthetic.
 
-Detailed temperature selection belongs on the [Choosing Fluid by Industry page](/thermic-fluid/choosing-fluid-by-industry/).
+Detailed temperature selection belongs on the [Choosing Fluid by Industry page](choosing-fluid-by-industry/).
 
 ## Common applications
 
-<div class="application-grid">
-  <div class="application-card"><span class="application-icon" aria-hidden="true">⌬</span><strong>Chemical processing</strong><p>Reactor, distillation, vessel and dryer heating.</p></div>
-  <div class="application-card"><span class="application-icon" aria-hidden="true">◒</span><strong>Food processing</strong><p>Indirect heat for frying, baking, drying and temperature control.</p></div>
-  <div class="application-card"><span class="application-icon" aria-hidden="true">✣</span><strong>Textile</strong><p>Heat for stenters, calenders, dryers and dyeing equipment.</p></div>
-  <div class="application-card"><span class="application-icon" aria-hidden="true">✚</span><strong>Pharmaceutical</strong><p>Controlled indirect heating for reactors and process vessels.</p></div>
-  <div class="application-card"><span class="application-icon" aria-hidden="true">⬡</span><strong>Plastics and rubber</strong><p>Press, laminator, extruder and mould-temperature duties.</p></div>
-  <div class="application-card"><span class="application-icon" aria-hidden="true">▰</span><strong>Asphalt and bitumen</strong><p>Keeps viscous materials hot enough to store, pump and process.</p></div>
-  <div class="application-card"><span class="application-icon" aria-hidden="true">☼</span><strong>Energy systems</strong><p>Heat collection, transfer and thermal-energy storage duties.</p></div>
-  <div class="application-card"><span class="application-icon" aria-hidden="true">◫</span><strong>Industrial manufacturing</strong><p>Ovens, tanks, dryers and multiple indirect process users.</p></div>
-</div>
+<div class="application-card" style="--card-accent: #c9622a;"><span class="application-icon" aria-hidden="true">⌬</span><strong>Chemical processing</strong><ul><li>Reactor heating</li><li>Distillation columns</li><li>Dryer temperature control</li></ul></div>
+  <div class="application-card" style="--card-accent: #3e6e8e;"><span class="application-icon" aria-hidden="true">◒</span><strong>Food processing</strong><ul><li>Frying and baking lines</li><li>Drying ovens</li><li>Temperature control</li></ul></div>
+  <div class="application-card" style="--card-accent: #639922;"><span class="application-icon" aria-hidden="true">✣</span><strong>Textile</strong><ul><li>Stenters and calenders</li><li>Dryers</li><li>Dyeing equipment</li></ul></div>
+  <div class="application-card" style="--card-accent: #534AB7;"><span class="application-icon" aria-hidden="true">✚</span><strong>Pharmaceutical</strong><ul><li>Reactor heating</li><li>Process vessel control</li><li>Controlled indirect heat</li></ul></div>
+  <div class="application-card" style="--card-accent: #993556;"><span class="application-icon" aria-hidden="true">⬡</span><strong>Plastics and rubber</strong><ul><li>Press heating</li><li>Laminators and extruders</li><li>Mould-temperature duties</li></ul></div>
+  <div class="application-card" style="--card-accent: #5f5e5a;"><span class="application-icon" aria-hidden="true">▰</span><strong>Asphalt and bitumen</strong><ul><li>Keeps material hot</li><li>Storage and pumping</li><li>Process handling</li></ul></div>
+  <div class="application-card" style="--card-accent: #b8482e;"><span class="application-icon" aria-hidden="true">☼</span><strong>Energy systems</strong><ul><li>Heat collection</li><li>Thermal-energy storage</li><li>Heat transfer duties</li></ul></div>
+  <div class="application-card" style="--card-accent: #185fa5;"><span class="application-icon" aria-hidden="true">◫</span><strong>Industrial manufacturing</strong><ul><li>Ovens and tanks</li><li>Dryers</li><li>Multiple process users</li></ul></div>
 
 ## Benefits and limitations
 
@@ -171,13 +235,13 @@ Detailed temperature selection belongs on the [Choosing Fluid by Industry page](
   </section>
 </div>
 
-The complete comparison belongs on the [Thermic Fluid vs Alternatives page](/thermic-fluid/vs-alternatives/).
+The complete comparison belongs on the [Thermic Fluid vs Alternatives page](vs-alternatives/).
 
 ## Basic fluid care
 
 Thermic fluid lasts longer when circulation remains adequate, excessive temperature is avoided, air exposure is controlled and contamination is prevented. Operators should watch temperatures, pressure, pump condition, expansion-tank level and leaks, while periodic analysis confirms whether the fluid itself is changing. Detailed tasks and frequencies belong in the maintenance programme.
 
-<a class="learn-more-card" href="/thermic-fluid/maintenance-schedule/">
+<a class="learn-more-card" href="maintenance-schedule/">
   <strong>Build a thermic fluid maintenance schedule</strong>
   <span>Use practical shift, weekly, monthly and shutdown checks for the fluid and system equipment.</span>
 </a>
@@ -185,7 +249,7 @@ Thermic fluid lasts longer when circulation remains adequate, excessive temperat
 ## Next questions
 
 <nav class="next-question-grid" aria-label="Next thermic fluid guides">
-  <a href="/thermic-fluid/vs-alternatives/"><span class="next-question-number" aria-hidden="true">01</span><strong>Thermic Fluid vs Alternatives</strong><p class="next-question-prompt">Which heating method fits the duty?</p><p>Compare thermic fluid with steam and electric heating.</p></a>
-  <a href="/thermic-fluid/choosing-fluid-by-industry/"><span class="next-question-number" aria-hidden="true">02</span><strong>Choosing Fluid by Industry</strong><p class="next-question-prompt">Which fluid fits the application?</p><p>Build a duty sheet before comparing products or brands.</p></a>
-  <a href="/thermic-fluid/testing-and-analysis/"><span class="next-question-number" aria-hidden="true">03</span><strong>Testing and Analysis</strong><p class="next-question-prompt">How is fluid condition confirmed?</p><p>Collect a representative sample and turn test results into action.</p></a>
+  <a href="vs-alternatives/"><span class="next-question-number" aria-hidden="true">01</span><strong>Thermic Fluid vs Alternatives</strong><p class="next-question-prompt">Which heating method fits the duty?</p><p>Compare thermic fluid with steam and electric heating.</p></a>
+  <a href="choosing-fluid-by-industry/"><span class="next-question-number" aria-hidden="true">02</span><strong>Choosing Fluid by Industry</strong><p class="next-question-prompt">Which fluid fits the application?</p><p>Build a duty sheet before comparing products or brands.</p></a>
+  <a href="testing-and-analysis/"><span class="next-question-number" aria-hidden="true">03</span><strong>Testing and Analysis</strong><p class="next-question-prompt">How is fluid condition confirmed?</p><p>Collect a representative sample and turn test results into action.</p></a>
 </nav>

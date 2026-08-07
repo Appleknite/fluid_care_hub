@@ -118,4 +118,4 @@ Use one controlled table with:
 
 The value is not in producing more charts. It is in recognising change early enough to act deliberately.
 
-Read the full [thermic fluid testing and analysis guide](/thermic-fluid/testing-and-analysis/).
+Read the full [thermic fluid testing and analysis guide](../../thermic-fluid/testing-and-analysis/).

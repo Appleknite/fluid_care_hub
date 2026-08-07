@@ -101,11 +101,11 @@ Track bulk temperature, return temperature and heater surface or film temperatur
   <figcaption>Example only: a logged trend exposes a developing change that a single spot-check may miss.</figcaption>
 </figure>
 
-> **Beginner note:** Film temperature is the value most closely linked to fluid degradation. See [Choosing Fluid by Industry](/thermic-fluid/choosing-fluid-by-industry/) for why bulk and film temperature differ.
+> **Beginner note:** Film temperature is the value most closely linked to fluid degradation. See [Choosing Fluid by Industry](../choosing-fluid-by-industry/) for why bulk and film temperature differ.
 
 ## Pressure and flow monitoring
 
-A drop in pressure or flow can indicate an early circulation problem. It may appear before the warning signs described in [Signs Fluid Needs Replacement](/thermic-fluid/signs-fluid-needs-replacement/) become visible.
+A drop in pressure or flow can indicate an early circulation problem. It may appear before the warning signs described in [Signs Fluid Needs Replacement](../signs-fluid-needs-replacement/) become visible.
 
 > **Beginner note:** This is your earliest warning system. Catching a flow drop here can prevent the symptoms covered in Signs Fluid Needs Replacement from developing at all.
 
@@ -137,7 +137,7 @@ Common leak points include flanges, pump seals and valve packing. Check them eac
 
 Fluid analysis confirms whether condition is stable, changing or near the end of practical service. The sampling method, test schedule and interpretation are covered in the dedicated guide.
 
-<a class="learn-more-card" href="/thermic-fluid/testing-and-analysis/">
+<a class="learn-more-card" href="../testing-and-analysis/">
   <strong>Thermic Fluid Testing and Analysis</strong>
   <span>Review sampling, core tests, interpretation and follow-up actions.</span>
 </a>
@@ -193,7 +193,7 @@ Common causes include low level, air ingress, restriction, excessive cold viscos
 
 ### Why is the expansion tank becoming hot?
 
-Some warmth can be normal. Unexpected or excessive heat can indicate circulation, venting or design problems that increase oxidation exposure; see [Operational and design causes](/thermic-fluid/signs-fluid-needs-replacement/#operational-and-design-causes).
+Some warmth can be normal. Unexpected or excessive heat can indicate circulation, venting or design problems that increase oxidation exposure; see [Operational and design causes](../signs-fluid-needs-replacement/#operational-and-design-causes).
 
 ### How can thermic fluid life be increased?
 

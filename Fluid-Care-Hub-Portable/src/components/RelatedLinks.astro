@@ -4,17 +4,20 @@ interface Link {
   url: string;
 }
 
+import { relativeHref } from "../utils/relative-href.ts";
+
 interface Props {
   links: Link[];
 }
 
 const { links } = Astro.props;
+const currentPath = Astro.url.pathname.endsWith("/") ? Astro.url.pathname : `${Astro.url.pathname}/`;
 ---
 {links.length > 0 && (
   <nav class="related-links" aria-label="Related thermic fluid guides">
     <strong>Continue reading</strong>
     <ul>
-      {links.map((link) => <li><a href={link.url}>{link.label}</a></li>)}
+      {links.map((link) => <li><a href={relativeHref(currentPath, link.url)}>{link.label}</a></li>)}
     </ul>
   </nav>
 )}

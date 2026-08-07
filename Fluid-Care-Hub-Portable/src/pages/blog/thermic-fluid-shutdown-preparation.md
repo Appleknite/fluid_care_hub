@@ -119,4 +119,4 @@ A compact pack should contain:
 
 The objective is a controlled intervention with evidence that the original cause was corrected—not simply a fluid change completed before production restarts.
 
-Read the full [thermic fluid maintenance schedule](/thermic-fluid/maintenance-schedule/).
+Read the full [thermic fluid maintenance schedule](../../thermic-fluid/maintenance-schedule/).

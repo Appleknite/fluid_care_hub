@@ -4,17 +4,20 @@ interface Crumb {
   url: string;
 }
 
+import { relativeHref } from "../utils/relative-href.ts";
+
 interface Props {
   items: Crumb[];
 }
 
 const { items } = Astro.props;
+const currentPath = Astro.url.pathname.endsWith("/") ? Astro.url.pathname : `${Astro.url.pathname}/`;
 ---
 <nav class="breadcrumbs" aria-label="Breadcrumb">
   <ol>
     {items.map((item, index) => (
       <li>
-        {index === items.length - 1 ? <span aria-current="page">{item.label}</span> : <a href={item.url}>{item.label}</a>}
+        {index === items.length - 1 ? <span aria-current="page">{item.label}</span> : <a href={relativeHref(currentPath, item.url)}>{item.label}</a>}
       </li>
     ))}
   </ol>

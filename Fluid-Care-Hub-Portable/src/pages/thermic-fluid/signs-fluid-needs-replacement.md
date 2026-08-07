@@ -93,7 +93,7 @@ Process material in a fluid sample can indicate a heat-exchanger breach. Investi
 
 ## Mixed fluids
 
-Combining incompatible products can change viscosity, create sludge and compromise approvals or analysis baselines. See [Fluid Compatibility](/thermic-fluid/choosing-fluid-by-industry/#compatibility-is-a-safety-check) before any top-up.
+Combining incompatible products can change viscosity, create sludge and compromise approvals or analysis baselines. See [Fluid Compatibility](../choosing-fluid-by-industry/#compatibility-is-a-safety-check) before any top-up.
 
 ## Operational and design causes
 
@@ -110,7 +110,7 @@ Thermic fluid can catch fire when a leak or vapour reaches an ignition source or
 
 Rising acid number, material viscosity change, falling flash point, moisture, low/high boilers and carbon residue can confirm mechanisms suggested by operating symptoms.
 
-<a class="learn-more-card" href="/thermic-fluid/testing-and-analysis/"><strong>Testing and Analysis</strong><span>See how to sample, interpret a full panel and choose the next action.</span></a>
+<a class="learn-more-card" href="../testing-and-analysis/"><strong>Testing and Analysis</strong><span>See how to sample, interpret a full panel and choose the next action.</span></a>
 
 ## Replacement and flushing decisions
 
@@ -132,7 +132,7 @@ See [Slow heating and higher fuel use](#slow-heating-and-higher-fuel-use); diagn
 
 ### How long does thermic fluid normally last?
 
-There is no universal lifespan. Chemistry, temperature, circulation, air exposure, contamination and maintenance determine service life; [testing](/thermic-fluid/testing-and-analysis/) is more reliable than age alone.
+There is no universal lifespan. Chemistry, temperature, circulation, air exposure, contamination and maintenance determine service life; [testing](../testing-and-analysis/) is more reliable than age alone.
 
 ### Is flushing necessary during replacement?
 

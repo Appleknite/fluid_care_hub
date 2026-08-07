@@ -1,3 +1,8 @@
+---
+import { relativeHref } from "../utils/relative-href.ts";
+
+const currentPath = Astro.url.pathname.endsWith("/") ? Astro.url.pathname : `${Astro.url.pathname}/`;
+---
 <footer class="site-footer">
   <div class="footer-inner">
     <section>
@@ -7,10 +12,10 @@
     <section>
       <h2>Site</h2>
       <ul>
-        <li><a href="/thermic-fluid/">Thermic fluid guide</a></li>
-        <li><a href="/blog/">Technical updates</a></li>
-        <li><a href="/about/">About</a></li>
-        <li><a href="/contact/">Contact</a></li>
+        <li><a href={relativeHref(currentPath, "/thermic-fluid/")}>Thermic fluid guide</a></li>
+        <li><a href={relativeHref(currentPath, "/blog/")}>Technical updates</a></li>
+        <li><a href={relativeHref(currentPath, "/about/")}>About</a></li>
+        <li><a href={relativeHref(currentPath, "/contact/")}>Contact</a></li>
       </ul>
     </section>
     <section>

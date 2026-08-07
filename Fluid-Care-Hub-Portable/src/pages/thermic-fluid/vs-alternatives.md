@@ -78,7 +78,7 @@ Direct firing puts combustion heat directly into process equipment. It can be si
 
 Thermic fluid's pressure advantage does not remove its hazards. A leak can soak insulation, contact a hot surface and ignite; loss of circulation can overheat fluid at the heater. Steam, hot water, electric and direct-fired systems each have different stored-energy, pressure, electrical, combustion and hot-surface risks.
 
-See [Signs Fluid Needs Replacement](/thermic-fluid/signs-fluid-needs-replacement/) for degradation and fire-risk warning signs, and [Testing and Analysis](/thermic-fluid/testing-and-analysis/) for condition evidence.
+See [Signs Fluid Needs Replacement](../signs-fluid-needs-replacement/) for degradation and fire-risk warning signs, and [Testing and Analysis](../testing-and-analysis/) for condition evidence.
 
 ## Selection guide
 
@@ -98,11 +98,11 @@ See [Signs Fluid Needs Replacement](/thermic-fluid/signs-fluid-needs-replacement
   <figcaption>Use this as a screening path, then complete a duty and lifecycle-cost study.</figcaption>
 </figure>
 
-Continue with [Choosing Fluid by Industry](/thermic-fluid/choosing-fluid-by-industry/) once thermic fluid remains a feasible option.
+Continue with [Choosing Fluid by Industry](../choosing-fluid-by-industry/) once thermic fluid remains a feasible option.
 
 ## Common questions
 
 ### Can thermic fluid catch fire?
 
-Yes. A leak can ignite when it reaches an ignition source or sufficiently hot surface. Fluid condition, containment, circulation, ventilation and leak response all matter; see the [replacement signs](/thermic-fluid/signs-fluid-needs-replacement/#fire-risk) and [testing guide](/thermic-fluid/testing-and-analysis/#flash-point).
+Yes. A leak can ignite when it reaches an ignition source or sufficiently hot surface. Fluid condition, containment, circulation, ventilation and leak response all matter; see the [replacement signs](../signs-fluid-needs-replacement/#fire-risk) and [testing guide](../testing-and-analysis/#flash-point).
 
