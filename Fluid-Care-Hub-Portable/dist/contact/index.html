@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v5.18.2"><title>Contact Fluid Care Hub | Route an Industrial Enquiry</title><meta name="description" content="Send a thermic fluid, lubricant or petroleum-testing enquiry to the business best placed to help."><link rel="canonical" href="http://localhost:4321/contact/"><meta property="og:title" content="Contact Fluid Care Hub | Route an Industrial Enquiry"><meta property="og:description" content="Send a thermic fluid, lubricant or petroleum-testing enquiry to the business best placed to help."><meta property="og:image" content="http://localhost:4321/og-card.svg"><meta property="og:type" content="website"><meta property="og:url" content="http://localhost:4321/contact/"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"http://localhost:4321/"},{"@type":"ListItem","position":2,"name":"Contact","item":"http://localhost:4321/contact/"}]}]}</script><link rel="stylesheet" href="/_astro/thermic-fluid-shutdown-preparation.pugFzjEu.css"></head> <body> <a class="skip-link" href="#main-content">Skip to content</a> <header class="site-header"> <div class="header-inner"> <a class="brand" href="../" aria-label="Fluid Care Hub home">Fluid Care <span>Hub</span></a> <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation"> <span aria-hidden="true"></span> <span aria-hidden="true"></span> <span aria-hidden="true"></span> </button> <nav id="primary-menu" class="primary-nav" aria-label="Primary navigation"> <ul class="nav-list"> <li class="nav-item nav-item--has-menu"> <div class="nav-parent"> <a class="nav-link nav-parent-link" href="../thermic-fluid/">
+Thermic Fluid
+</a> <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="thermic-fluid-menu" aria-label="Show Thermic Fluid guides"> <span aria-hidden="true"></span> </button> </div> <div class="nav-panel" id="thermic-fluid-menu"> <ul class="subnav-list"> <li> <a href="../thermic-fluid/"> Thermic Fluid overview </a> </li><li> <a href="../thermic-fluid/vs-alternatives/"> Thermic Fluid vs alternatives </a> </li><li> <a href="../thermic-fluid/choosing-fluid-by-industry/"> Choosing fluid by industry </a> </li><li> <a href="../thermic-fluid/maintenance-schedule/"> Maintenance schedule </a> </li><li> <a href="../thermic-fluid/signs-fluid-needs-replacement/"> Replacement signs and causes </a> </li><li> <a href="../thermic-fluid/testing-and-analysis/"> Testing and analysis </a> </li> </ul> </div> </li> <li class="nav-item"> <a class="nav-link" href="../blog/">Updates</a> </li> <li class="nav-item"> <a class="nav-link" href="../about/">About</a> </li> <li class="nav-item"> <a class="nav-link" href="./" aria-current="page">Contact</a> </li> </ul> </nav> </div> </header> <script>
+  const header = document.querySelector(".site-header");
+  const navToggle = header?.querySelector(".nav-toggle");
+  const primaryNav = header?.querySelector(".primary-nav");
+  const submenuItem = header?.querySelector(".nav-item--has-menu");
+  const submenuToggle = header?.querySelector(".submenu-toggle");
+  const parentLink = header?.querySelector(".nav-parent-link");
+  const mobileQuery = window.matchMedia("(max-width: 800px)");
+
+  const setMenuOpen = (open) => {
+    if (!header || !navToggle) return;
+    header.dataset.menuOpen = String(open);
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+  };
+
+  const setSubmenuOpen = (open) => {
+    if (!submenuItem || !submenuToggle) return;
+    submenuItem.classList.toggle("is-open", open);
+    submenuToggle.setAttribute("aria-expanded", String(open));
+    submenuToggle.setAttribute("aria-label", open ? "Hide Thermic Fluid guides" : "Show Thermic Fluid guides");
+  };
+
+  navToggle?.addEventListener("click", () => {
+    setMenuOpen(navToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  submenuToggle?.addEventListener("click", () => {
+    setSubmenuOpen(submenuToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  parentLink?.addEventListener("click", (event) => {
+    if (!mobileQuery.matches) return;
+    event.preventDefault();
+    setSubmenuOpen(submenuToggle?.getAttribute("aria-expanded") !== "true");
+  });
+
+  primaryNav?.addEventListener("click", (event) => {
+    const link = event.target.closest("a");
+    if (link && !link.classList.contains("nav-parent-link")) {
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+
+    if (submenuToggle?.getAttribute("aria-expanded") === "true") {
+      setSubmenuOpen(false);
+      submenuToggle.focus();
+      return;
+    }
+
+    if (navToggle?.getAttribute("aria-expanded") === "true") {
+      setMenuOpen(false);
+      navToggle.focus();
+    }
+  });
+
+  mobileQuery.addEventListener("change", () => {
+    setMenuOpen(false);
+    setSubmenuOpen(false);
+  });
+</script>  <main id="main-content" class="page-shell"> <nav class="breadcrumbs" aria-label="Breadcrumb"> <ol> <li> <a href="../">Home</a> </li><li> <span aria-current="page">Contact</span> </li> </ol> </nav> <div class="article-grid"> <section> <header class="article-header"> <h1>Route your enquiry to the right team.</h1> <p class="lede">Choose the topic and include the operating detail needed for a useful first response.</p> </header> <div class="article-body"> <div class="placeholder-note" role="note">
+[NEEDS: Formspree endpoint] Form delivery will be activated when the endpoint is supplied.
+</div> <form action="[NEEDS: Formspree endpoint]" method="POST"> <div class="form-grid"> <label>
+Name
+<input type="text" name="name" autocomplete="name" required> </label> <label>
+Work email
+<input type="email" name="email" autocomplete="email" required> </label> <label>
+Company
+<input type="text" name="company" autocomplete="organization"> </label> <label>
+Topic
+<select name="topic" required> <option value="">Select a topic</option> <option value="thermic-fluid">Thermic fluid — QuickPetro</option> <option value="lubricants">Lubricants — Legato</option> <option value="testing">Testing — Dev Petroleum Laboratory</option> <option value="editorial">Fluid Care Hub content</option> </select> </label> <label class="full-field">
+What is happening?
+<textarea name="message" placeholder="Include fluid name, operating temperature, system volume, symptoms, maintenance history and available test results." required></textarea> </label> <input type="hidden" name="_subject" value="Fluid Care Hub enquiry"> </div> <div class="button-row"> <button class="button" type="submit">Send enquiry</button> </div> </form> <script>
+            const topic = new URLSearchParams(window.location.search).get("topic");
+            const topicSelect = document.querySelector('select[name="topic"]');
+            if (topic && topicSelect?.querySelector(`option[value="${CSS.escape(topic)}"]`)) {
+              topicSelect.value = topic;
+            }
+          </script> </div> </section> <aside class="article-aside"> <strong>Useful details</strong> <ul> <li>Fluid product and age</li> <li>Normal and maximum temperature</li> <li>System volume</li> <li>Observed symptoms</li> <li>Latest lab report</li> <li>Planned shutdown date</li> </ul> </aside> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <section> <h2>Fluid Care Hub</h2> <p>Independent, practical guidance for people responsible for industrial heat-transfer systems.</p> </section> <section> <h2>Site</h2> <ul> <li><a href="../thermic-fluid/">Thermic fluid guide</a></li> <li><a href="../blog/">Technical updates</a></li> <li><a href="../about/">About</a></li> <li><a href="./">Contact</a></li> </ul> </section> <section> <h2>Related businesses</h2> <ul> <li><a href="https://quickpetro.in" rel="external">QuickPetro</a></li> <li><a href="https://legato.com" rel="external">Legato Speciality Lubricants</a></li> <li><a href="https://devpetroleum.com" rel="external">Dev Petroleum Testing Laboratory</a></li> </ul> </section> <p class="footer-legal">© 2026 Fluid Care Hub. Technical guidance should be checked against your fluid supplier’s data sheet and site safety procedures.</p> </div> </footer> </body></html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v5.18.2"><title>Choosing Thermic Fluid by Industry and Duty</title><meta name="description" content="Choose thermic fluid from process temperature, film temperature, chemistry, low-temperature fit, compatibility and lifecycle cost."><link rel="canonical" href="http://localhost:4321/thermic-fluid/choosing-fluid-by-industry/"><meta property="og:title" content="Choosing Thermic Fluid by Industry and Duty"><meta property="og:description" content="Choose thermic fluid from process temperature, film temperature, chemistry, low-temperature fit, compatibility and lifecycle cost."><meta property="og:image" content="http://localhost:4321/og-card.svg"><meta property="og:type" content="article"><meta property="og:url" content="http://localhost:4321/thermic-fluid/choosing-fluid-by-industry/"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"http://localhost:4321/"},{"@type":"ListItem","position":2,"name":"Thermic fluid","item":"http://localhost:4321/thermic-fluid/"},{"@type":"ListItem","position":3,"name":"Choosing fluid by industry","item":"http://localhost:4321/thermic-fluid/choosing-fluid-by-industry/"}]},{"@type":"TechArticle","headline":"Choosing Thermic Fluid by Industry and Duty","description":"Choose thermic fluid from process temperature, film temperature, chemistry, low-temperature fit, compatibility and lifecycle cost.","datePublished":"2026-07-29","dateModified":"2026-08-03","mainEntityOfPage":"http://localhost:4321/thermic-fluid/choosing-fluid-by-industry/","author":{"@type":"Organization","name":"QuickPetro","url":"https://quickpetro.in"},"publisher":{"@type":"Organization","name":"QuickPetro","url":"https://quickpetro.in"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can different thermic fluids be mixed?","acceptedAnswer":{"@type":"Answer","text":"Only after both suppliers confirm compatibility for the exact products and system. Mixing can change viscosity, stability, approvals and analysis baselines."}},{"@type":"Question","name":"Can I top up with another brand?","acceptedAnswer":{"@type":"Answer","text":"Do not assume brand-to-brand compatibility. Confirm base chemistry, additive system, approvals and supplier guidance first."}},{"@type":"Question","name":"Is food-grade thermic fluid a separate chemistry?","acceptedAnswer":{"@type":"Answer","text":"No. Food-grade describes suitability for a regulated use; an approved fluid may be mineral-based or synthetic."}}]}]}</script><link rel="stylesheet" href="/_astro/thermic-fluid-shutdown-preparation.pugFzjEu.css"></head> <body> <a class="skip-link" href="#main-content">Skip to content</a> <header class="site-header"> <div class="header-inner"> <a class="brand" href="../../" aria-label="Fluid Care Hub home">Fluid Care <span>Hub</span></a> <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation"> <span aria-hidden="true"></span> <span aria-hidden="true"></span> <span aria-hidden="true"></span> </button> <nav id="primary-menu" class="primary-nav" aria-label="Primary navigation"> <ul class="nav-list"> <li class="nav-item nav-item--has-menu is-section-current"> <div class="nav-parent"> <a class="nav-link nav-parent-link" href="../">
+Thermic Fluid
+</a> <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="thermic-fluid-menu" aria-label="Show Thermic Fluid guides"> <span aria-hidden="true"></span> </button> </div> <div class="nav-panel" id="thermic-fluid-menu"> <ul class="subnav-list"> <li> <a href="../"> Thermic Fluid overview </a> </li><li> <a href="../vs-alternatives/"> Thermic Fluid vs alternatives </a> </li><li> <a href="./" aria-current="page"> Choosing fluid by industry </a> </li><li> <a href="../maintenance-schedule/"> Maintenance schedule </a> </li><li> <a href="../signs-fluid-needs-replacement/"> Replacement signs and causes </a> </li><li> <a href="../testing-and-analysis/"> Testing and analysis </a> </li> </ul> </div> </li> <li class="nav-item"> <a class="nav-link" href="../../blog/">Updates</a> </li> <li class="nav-item"> <a class="nav-link" href="../../about/">About</a> </li> <li class="nav-item"> <a class="nav-link" href="../../contact/">Contact</a> </li> </ul> </nav> </div> </header> <script>
+  const header = document.querySelector(".site-header");
+  const navToggle = header?.querySelector(".nav-toggle");
+  const primaryNav = header?.querySelector(".primary-nav");
+  const submenuItem = header?.querySelector(".nav-item--has-menu");
+  const submenuToggle = header?.querySelector(".submenu-toggle");
+  const parentLink = header?.querySelector(".nav-parent-link");
+  const mobileQuery = window.matchMedia("(max-width: 800px)");
+
+  const setMenuOpen = (open) => {
+    if (!header || !navToggle) return;
+    header.dataset.menuOpen = String(open);
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+  };
+
+  const setSubmenuOpen = (open) => {
+    if (!submenuItem || !submenuToggle) return;
+    submenuItem.classList.toggle("is-open", open);
+    submenuToggle.setAttribute("aria-expanded", String(open));
+    submenuToggle.setAttribute("aria-label", open ? "Hide Thermic Fluid guides" : "Show Thermic Fluid guides");
+  };
+
+  navToggle?.addEventListener("click", () => {
+    setMenuOpen(navToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  submenuToggle?.addEventListener("click", () => {
+    setSubmenuOpen(submenuToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  parentLink?.addEventListener("click", (event) => {
+    if (!mobileQuery.matches) return;
+    event.preventDefault();
+    setSubmenuOpen(submenuToggle?.getAttribute("aria-expanded") !== "true");
+  });
+
+  primaryNav?.addEventListener("click", (event) => {
+    const link = event.target.closest("a");
+    if (link && !link.classList.contains("nav-parent-link")) {
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+
+    if (submenuToggle?.getAttribute("aria-expanded") === "true") {
+      setSubmenuOpen(false);
+      submenuToggle.focus();
+      return;
+    }
+
+    if (navToggle?.getAttribute("aria-expanded") === "true") {
+      setMenuOpen(false);
+      navToggle.focus();
+    }
+  });
+
+  mobileQuery.addEventListener("change", () => {
+    setMenuOpen(false);
+    setSubmenuOpen(false);
+  });
+</script>  <main id="main-content" class="page-shell"> <nav class="breadcrumbs" aria-label="Breadcrumb"> <ol> <li> <a href="../../">Home</a> </li><li> <a href="../">Thermic fluid</a> </li><li> <span aria-current="page">Choosing fluid by industry</span> </li> </ol> </nav> <div class="article-grid"> <article> <header class="article-header"> <h1>Choosing Thermic Fluid by Industry and Duty</h1> <p class="lede">Choose thermic fluid from process temperature, film temperature, chemistry, low-temperature fit, compatibility and lifecycle cost.</p> <p class="article-meta">Reviewed 2026-08-03 · Practical guidance for plant and maintenance teams</p> </header> <div class="article-body"> <p>Choose fluid from the real operating duty, not the industry label alone. Confirm temperature limits, cold-start behaviour, system design, materials, regulatory suitability, contamination risk and service support against current product data.</p>
+<h2 id="1-define-the-process-temperature">1. Define the process temperature</h2>
+<p>Record normal and maximum heater outlet, process inlet, return, ambient and startup temperatures. Also record hours, cycling, system volume, pump and piping limits, materials, seals and contamination risks.</p>
+<h2 id="2-film-temperature-is-not-bulk-temperature">2. Film temperature is not bulk temperature</h2>
+<p>Bulk temperature is the circulating fluid temperature. Film temperature is the thin layer touching the heater surface, and it is usually hotter; exceeding the product’s film limit can crack fluid even when the bulk reading looks acceptable.</p>
+<figure class="reference-visual">
+  <svg viewBox="0 0 820 260" role="img" aria-labelledby="film-title film-desc">
+    <title id="film-title">Bulk and film temperature at a heater coil</title>
+    <desc id="film-desc">A hot heater wall transfers heat through a hotter fluid film into the circulating bulk fluid.</desc>
+    <rect class="heat-source" x="80" y="65" width="160" height="130" rx="16"></rect><text class="diagram-label light" x="160" y="126">Heater wall</text><text class="diagram-label light" x="160" y="151">hottest surface</text>
+    <rect class="film-zone" x="240" y="65" width="115" height="130"></rect><text class="diagram-label" x="298" y="126">Fluid film</text><text class="diagram-label" x="298" y="151">hotter</text>
+    <path class="flow-line" d="M355 130H500"></path>
+    <rect class="return-source" x="500" y="65" width="240" height="130" rx="16"></rect><text class="diagram-label light" x="620" y="126">Circulating bulk fluid</text><text class="diagram-label light" x="620" y="151">measured in the loop</text>
+  </svg>
+  <figcaption>Illustrative only. Actual bulk and film-temperature limits are product-specific.</figcaption>
+</figure>
+<blockquote>
+<p><strong>Directional orientation:</strong> Mineral oils commonly fit moderate-temperature duties, while some synthetic products are selected for sustained duties around 280°C and above. Values near 320°C or higher require specific current product data and heater-film verification—not a category assumption.</p>
+</blockquote>
+<h2 id="3-mineral-oil-or-synthetic-fluid">3. Mineral oil or synthetic fluid?</h2>
+<div class="comparison-pair">
+  <section><strong>Mineral oil often wins when</strong><p>The duty is moderate, cold-start demands are manageable, supply is straightforward and purchase cost matters.</p></section>
+  <section><strong>Synthetic fluid often wins when</strong><p>Higher sustained temperature, wider operating range, lower cold viscosity or longer high-temperature service justifies added cost.</p></section>
+</div>
+<h2 id="4-food-grade-approved-fluids">4. Food-grade approved fluids</h2>
+<div class="status-badge">Regulated-use suitability</div>
+<p>“Food-grade” is not a separate fluid chemistry. It describes suitability for a regulated use, and an approved product may be mineral-based or synthetic. Verify the exact current approval and whether incidental food contact is reasonably possible.</p>
+<h2 id="5-open-or-closed-system">5. Open or closed system?</h2>
+<figure class="reference-visual">
+  <svg viewBox="0 0 900 260" role="img" aria-labelledby="system-title system-desc">
+    <title id="system-title">Open and closed expansion arrangements</title>
+    <desc id="system-desc">An open arrangement exposes fluid to air, while a closed or inerted arrangement controls oxygen contact.</desc>
+    <g class="diagram-box"><rect x="60" y="55" width="330" height="150" rx="12"></rect><text x="225" y="92">Open arrangement</text><path class="flow-line" d="M140 165H310"></path><text x="225" y="138">More air exposure</text></g>
+    <g class="diagram-box"><rect x="510" y="55" width="330" height="150" rx="12"></rect><text x="675" y="92">Closed / inerted arrangement</text><path class="flow-line" d="M590 165H760"></path><text x="675" y="138">Controlled oxygen contact</text></g>
+  </svg>
+  <figcaption>System design changes oxidation exposure and therefore fluid-selection priorities.</figcaption>
+</figure>
+<h2 id="6-low-temperature-performance">6. Low-temperature performance</h2>
+<p>Cold viscosity controls pumpability and startup load. Review viscosity across the site’s actual ambient and startup range—not only pour point.</p>
+<figure class="reference-visual"><svg viewBox="0 0 780 270" role="img" aria-labelledby="cold-title"><title id="cold-title">Directional cold-viscosity comparison</title><line class="chart-axis" x1="70" y1="220" x2="730" y2="220"></line><line class="chart-axis" x1="70" y1="30" x2="70" y2="220"></line><path class="chart-line" d="M90 55 C240 100 390 170 710 205"></path><path class="chart-line secondary" d="M90 115 C250 150 430 190 710 210"></path><text class="chart-label" x="500" y="150">Higher cold viscosity</text><text class="chart-label" x="500" y="196">Lower cold viscosity</text></svg><figcaption>Directional only: compare current viscosity curves for the candidate products.</figcaption></figure>
+<h2 id="7-thermal-stability-and-oxidation-resistance">7. Thermal stability and oxidation resistance</h2>
+<p>Thermal stability describes resistance to molecular cracking under heat. Oxidation resistance describes behaviour when hot fluid contacts oxygen. A product strong in one area can still fail early if the system exposes it to the other stress.</p>
+<h2 id="8-property-comparison">8. Property comparison</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Selection property</th><th>Mineral-oil-based</th><th>Synthetic</th><th>Food-grade approved</th></tr></thead><tbody><tr><td>General fit</td><td>Moderate, cost-sensitive duty</td><td>Higher or wider temperature duty where product data supports it</td><td>Regulated-use requirement; may be mineral or synthetic</td></tr><tr><td>Cold startup</td><td>Product-specific; can be more viscous</td><td>Some products offer lower cold viscosity</td><td>Product-specific</td></tr><tr><td>Thermal stability</td><td>Suitable within product limits</td><td>Often selected for demanding high-temperature service</td><td>Depends on underlying chemistry</td></tr><tr><td>Oxidation control</td><td>System design remains critical</td><td>System design remains critical</td><td>System design remains critical</td></tr><tr><td>Main check</td><td>Bulk/film limits and cold viscosity</td><td>Compatibility, volatility, price and exact limits</td><td>Current approval plus all normal engineering checks</td></tr></tbody></table>
+<p class="table-note">Actual bulk and film-temperature limits are product-specific. Compare current technical data for the exact products.</p>
+<h2 id="9-industry-starting-points">9. Industry starting points</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Industry</th><th>Typical use</th><th>Selection emphasis</th></tr></thead><tbody><tr><td>Chemical processing</td><td>Reactors, distillation, dryers</td><td>Compatibility, stability, control and contamination consequence</td></tr><tr><td>Food processing</td><td>Fryers, ovens, vessel heating</td><td>Current approvals, incidental-contact risk, odour and documentation</td></tr><tr><td>Textile</td><td>Stenters, dryers, calenders</td><td>Long-loop flow, balancing, cold start and deposit control</td></tr><tr><td>Pharmaceutical</td><td>Vessels, dryers, controlled processes</td><td>Purity risk, documentation, stability and change control</td></tr><tr><td>Plastics and rubber</td><td>Presses, laminators, mould systems</td><td>Cycling, heat/cool range and small-channel viscosity</td></tr><tr><td>Asphalt and bitumen</td><td>Storage, tracing and process heating</td><td>Outdoor startup, circulation, fire controls and contamination</td></tr><tr><td>Energy systems</td><td>Solar thermal and storage</td><td>Temperature-dependent properties and modelling</td></tr><tr><td>Industrial manufacturing</td><td>Multi-user process heat</td><td>Availability, controls, lifecycle cost and service support</td></tr></tbody></table>
+<h2 id="10-compatibility-is-a-safety-check">10. Compatibility is a safety check</h2>
+<blockquote class="safety-warning"><p><strong>Do not mix or top up by category alone.</strong> Confirm the exact products' base chemistry, additives, approvals and supplier guidance. Mixing can alter viscosity, stability, test baselines and deposit behaviour.</p></blockquote>
+<h2 id="11-compare-lifecycle-cost">11. Compare lifecycle cost</h2>
+<figure class="reference-visual"><svg viewBox="0 0 880 220" role="img" aria-labelledby="cost-title"><title id="cost-title">Lifecycle cost categories</title><g class="diagram-box"><rect x="20" y="70" width="150" height="70" rx="8"></rect><text x="95" y="111">Initial fill</text></g><g class="diagram-box"><rect x="190" y="70" width="150" height="70" rx="8"></rect><text x="265" y="111">Energy</text></g><g class="diagram-box"><rect x="360" y="70" width="150" height="70" rx="8"></rect><text x="435" y="111">Monitoring</text></g><g class="diagram-box"><rect x="530" y="70" width="150" height="70" rx="8"></rect><text x="605" y="111">Downtime</text></g><g class="diagram-box"><rect x="700" y="70" width="160" height="70" rx="8"></rect><text x="780" y="111">Disposal</text></g></svg><figcaption>Total cost includes much more than fluid price.</figcaption></figure>
+<h2 id="12-supplier-comparison-checklist">12. Supplier comparison checklist</h2>
+<p>Ask each supplier to confirm in writing: recommended bulk and film limits; viscosity over the operating range; vapour pressure; materials and seal compatibility; mixing restrictions; fire properties and safety data; analysis support; cleaning and changeover requirements; regulatory suitability; and disposal guidance.</p>
+<p>QuickPetro can help compare supplier data against the actual system duty.</p>
+<h2 id="common-questions">Common questions</h2>
+<h3 id="can-different-thermic-fluids-be-mixed">Can different thermic fluids be mixed?</h3>
+<p>Only after both suppliers confirm compatibility for the exact products and system.</p>
+<h3 id="can-i-top-up-with-another-brand">Can I top up with another brand?</h3>
+<p>Do not assume brand-to-brand compatibility. Confirm chemistry, additives, approvals and supplier guidance first.</p>
+<h3 id="is-food-grade-thermic-fluid-a-separate-chemistry">Is food-grade thermic fluid a separate chemistry?</h3>
+<p>No. It describes regulated-use suitability; a food-grade-approved fluid may be mineral-based or synthetic.</p> </div> <nav class="related-links" aria-label="Related thermic fluid guides"><strong>Continue reading</strong><ul><li><a href="../vs-alternatives/">Thermic fluid vs alternatives</a></li><li><a href="../testing-and-analysis/">Testing and analysis</a></li></ul></nav>  </article> <aside class="article-aside"> <strong>Use this guide with</strong> <ul> <li>Your fluid supplier’s product data</li> <li>Your system design limits</li> <li>Your site safety procedure</li> <li>Representative fluid analysis</li> </ul> </aside> </div> </main>  <footer class="site-footer"> <div class="footer-inner"> <section> <h2>Fluid Care Hub</h2> <p>Independent, practical guidance for people responsible for industrial heat-transfer systems.</p> </section> <section> <h2>Site</h2> <ul> <li><a href="../">Thermic fluid guide</a></li> <li><a href="../../blog/">Technical updates</a></li> <li><a href="../../about/">About</a></li> <li><a href="../../contact/">Contact</a></li> </ul> </section> <section> <h2>Related businesses</h2> <ul> <li><a href="https://quickpetro.in" rel="external">QuickPetro</a></li> <li><a href="https://legato.com" rel="external">Legato Speciality Lubricants</a></li> <li><a href="https://devpetroleum.com" rel="external">Dev Petroleum Testing Laboratory</a></li> </ul> </section> <p class="footer-legal">© 2026 Fluid Care Hub. Technical guidance should be checked against your fluid supplier’s data sheet and site safety procedures.</p> </div> </footer> </body></html>

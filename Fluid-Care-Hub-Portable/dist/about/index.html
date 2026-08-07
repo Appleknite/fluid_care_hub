@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v5.18.2"><title>About Fluid Care Hub | Industrial Fluid Expertise</title><meta name="description" content="Learn how QuickPetro, Legato Speciality Lubricants and Dev Petroleum Testing Laboratory support this technical resource."><link rel="canonical" href="http://localhost:4321/about/"><meta property="og:title" content="About Fluid Care Hub | Industrial Fluid Expertise"><meta property="og:description" content="Learn how QuickPetro, Legato Speciality Lubricants and Dev Petroleum Testing Laboratory support this technical resource."><meta property="og:image" content="http://localhost:4321/og-card.svg"><meta property="og:type" content="website"><meta property="og:url" content="http://localhost:4321/about/"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"http://localhost:4321/"},{"@type":"ListItem","position":2,"name":"About","item":"http://localhost:4321/about/"}]},{"@type":"Organization","name":"Fluid Care Hub","url":"https://fluidcarehub.com","description":"Learn how QuickPetro, Legato Speciality Lubricants and Dev Petroleum Testing Laboratory support this technical resource.","member":[{"@type":"Organization","name":"QuickPetro","url":"https://quickpetro.in"},{"@type":"Organization","name":"Legato Speciality Lubricants","url":"https://legato.com"},{"@type":"Organization","name":"Dev Petroleum Testing Laboratory","url":"https://devpetroleum.com"}]}]}</script><link rel="stylesheet" href="/_astro/thermic-fluid-shutdown-preparation.pugFzjEu.css"></head> <body> <a class="skip-link" href="#main-content">Skip to content</a> <header class="site-header"> <div class="header-inner"> <a class="brand" href="../" aria-label="Fluid Care Hub home">Fluid Care <span>Hub</span></a> <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation"> <span aria-hidden="true"></span> <span aria-hidden="true"></span> <span aria-hidden="true"></span> </button> <nav id="primary-menu" class="primary-nav" aria-label="Primary navigation"> <ul class="nav-list"> <li class="nav-item nav-item--has-menu"> <div class="nav-parent"> <a class="nav-link nav-parent-link" href="../thermic-fluid/">
+Thermic Fluid
+</a> <button class="submenu-toggle" type="button" aria-expanded="false" aria-controls="thermic-fluid-menu" aria-label="Show Thermic Fluid guides"> <span aria-hidden="true"></span> </button> </div> <div class="nav-panel" id="thermic-fluid-menu"> <ul class="subnav-list"> <li> <a href="../thermic-fluid/"> Thermic Fluid overview </a> </li><li> <a href="../thermic-fluid/vs-alternatives/"> Thermic Fluid vs alternatives </a> </li><li> <a href="../thermic-fluid/choosing-fluid-by-industry/"> Choosing fluid by industry </a> </li><li> <a href="../thermic-fluid/maintenance-schedule/"> Maintenance schedule </a> </li><li> <a href="../thermic-fluid/signs-fluid-needs-replacement/"> Replacement signs and causes </a> </li><li> <a href="../thermic-fluid/testing-and-analysis/"> Testing and analysis </a> </li> </ul> </div> </li> <li class="nav-item"> <a class="nav-link" href="../blog/">Updates</a> </li> <li class="nav-item"> <a class="nav-link" href="./" aria-current="page">About</a> </li> <li class="nav-item"> <a class="nav-link" href="../contact/">Contact</a> </li> </ul> </nav> </div> </header> <script>
+  const header = document.querySelector(".site-header");
+  const navToggle = header?.querySelector(".nav-toggle");
+  const primaryNav = header?.querySelector(".primary-nav");
+  const submenuItem = header?.querySelector(".nav-item--has-menu");
+  const submenuToggle = header?.querySelector(".submenu-toggle");
+  const parentLink = header?.querySelector(".nav-parent-link");
+  const mobileQuery = window.matchMedia("(max-width: 800px)");
+
+  const setMenuOpen = (open) => {
+    if (!header || !navToggle) return;
+    header.dataset.menuOpen = String(open);
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+  };
+
+  const setSubmenuOpen = (open) => {
+    if (!submenuItem || !submenuToggle) return;
+    submenuItem.classList.toggle("is-open", open);
+    submenuToggle.setAttribute("aria-expanded", String(open));
+    submenuToggle.setAttribute("aria-label", open ? "Hide Thermic Fluid guides" : "Show Thermic Fluid guides");
+  };
+
+  navToggle?.addEventListener("click", () => {
+    setMenuOpen(navToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  submenuToggle?.addEventListener("click", () => {
+    setSubmenuOpen(submenuToggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  parentLink?.addEventListener("click", (event) => {
+    if (!mobileQuery.matches) return;
+    event.preventDefault();
+    setSubmenuOpen(submenuToggle?.getAttribute("aria-expanded") !== "true");
+  });
+
+  primaryNav?.addEventListener("click", (event) => {
+    const link = event.target.closest("a");
+    if (link && !link.classList.contains("nav-parent-link")) {
+      setMenuOpen(false);
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+
+    if (submenuToggle?.getAttribute("aria-expanded") === "true") {
+      setSubmenuOpen(false);
+      submenuToggle.focus();
+      return;
+    }
+
+    if (navToggle?.getAttribute("aria-expanded") === "true") {
+      setMenuOpen(false);
+      navToggle.focus();
+    }
+  });
+
+  mobileQuery.addEventListener("change", () => {
+    setMenuOpen(false);
+    setSubmenuOpen(false);
+  });
+</script>  <main id="main-content" class="page-shell"> <nav class="breadcrumbs" aria-label="Breadcrumb"> <ol> <li> <a href="../">Home</a> </li><li> <span aria-current="page">About</span> </li> </ol> </nav> <article class="article-grid"> <div> <header class="article-header"> <h1>Operational knowledge, made easier to use.</h1> <p class="lede">Fluid Care Hub turns practical industrial-fluid questions into clear guides for plant engineers, maintenance teams and procurement buyers.</p> </header> <div class="article-body"> <h2>Why this site exists</h2> <p>Thermic fluid decisions are rarely isolated product choices. Fluid condition depends on system design, operating temperature, flow, exposure to air, contamination, maintenance history and the way samples are collected. A useful answer must connect those factors instead of repeating a product brochure.</p> <p>Phase 1 therefore focuses on one complete topic cluster: thermic fluid. The goal is to help a reader move from an operating symptom to a sensible next step—check records, inspect the system, take a representative sample, interpret the results, and choose maintenance or replacement based on evidence.</p> <h2>Businesses behind the subject knowledge</h2> <div class="card-grid"> <section class="card"> <h3>QuickPetro</h3> <p class="card-context">Thermic fluid systems</p> <p>Thermic fluid treatment, filtration, cleaning and fluid-condition support.</p> <a href="https://quickpetro.in" rel="external">Visit QuickPetro</a> </section> <section class="card"> <h3>Legato Speciality Lubricants</h3> <p class="card-context">Lubricants</p> <p>Automotive and industrial lubricants and speciality synthetic fluids.</p> <a href="https://legato.com" rel="external">Visit Legato</a> </section> <section class="card"> <h3>Dev Petroleum Testing Laboratory</h3> <p class="card-context">Laboratory</p> <p>Petroleum-product testing laboratory described as NABL/ISO 17025 accredited.</p> <a href="https://devpetroleum.com" rel="external">Visit the laboratory</a> </section> </div> <blockquote><p>[NEEDS: specific NABL certificate number and scope for Dev Petroleum Testing Laboratory]</p></blockquote> <h2>Editorial approach</h2> <p>Content is written for decisions, not keyword density. Technical limits should always be checked against the actual fluid data sheet, system design documents and site safety procedure. Where laboratory results are involved, trends and operating context matter more than a single number viewed alone.</p> <p>No testimonials, client logos, case studies or certification details are invented. Specific credentials that have not been supplied remain clearly marked for confirmation before the final domain launch.</p> </div> </div> <aside class="article-aside"> <strong>Phase 1 boundaries</strong> <ul> <li>Thermic fluid only</li> <li>No advertising</li> <li>No user accounts</li> <li>No database</li> <li>One relevant CTA path</li> </ul> </aside> </article> </main>  <footer class="site-footer"> <div class="footer-inner"> <section> <h2>Fluid Care Hub</h2> <p>Independent, practical guidance for people responsible for industrial heat-transfer systems.</p> </section> <section> <h2>Site</h2> <ul> <li><a href="../thermic-fluid/">Thermic fluid guide</a></li> <li><a href="../blog/">Technical updates</a></li> <li><a href="./">About</a></li> <li><a href="../contact/">Contact</a></li> </ul> </section> <section> <h2>Related businesses</h2> <ul> <li><a href="https://quickpetro.in" rel="external">QuickPetro</a></li> <li><a href="https://legato.com" rel="external">Legato Speciality Lubricants</a></li> <li><a href="https://devpetroleum.com" rel="external">Dev Petroleum Testing Laboratory</a></li> </ul> </section> <p class="footer-legal">© 2026 Fluid Care Hub. Technical guidance should be checked against your fluid supplier’s data sheet and site safety procedures.</p> </div> </footer> </body></html>
